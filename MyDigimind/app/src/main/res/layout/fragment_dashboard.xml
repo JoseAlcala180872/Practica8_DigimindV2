@@ -22,6 +22,7 @@
         android:textSize="20sp"
         android:text="@string/what_do_you_want_to_remember_to_do"/>
     <EditText
+        android:id="@+id/et_titulo"
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:hint="@string/take_my_pill"
@@ -43,6 +44,7 @@
                 android:text="@string/monday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/monday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -55,6 +57,7 @@
                 android:text="@string/tuesday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/tuesday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -67,6 +70,7 @@
                 android:text="@string/wednesday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/wednesday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -79,6 +83,7 @@
                 android:text="@string/thursday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/thursday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -91,6 +96,7 @@
                 android:text="@string/friday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/friday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -103,6 +109,7 @@
                 android:text="@string/saturday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/saturday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -115,6 +122,7 @@
                 android:text="@string/sunday"
                 android:textSize="20sp"/>
             <CheckBox
+                android:id="@+id/sunday"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="30dp"/>
@@ -128,8 +136,17 @@
         android:textSize="20sp"
         android:textColor="@color/colorAccent"/>
     <Button
+        android:id="@+id/btn_time"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/set_time"
         android:background="?android:attr/selectableItemBackground"/>
+    <Button
+        android:id="@+id/btn_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Done"
+        />
+
 </LinearLayout>
